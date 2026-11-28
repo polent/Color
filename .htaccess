@@ -30,7 +30,7 @@
 <IfModule mod_headers.c>
     Header always set X-Content-Type-Options "nosniff"
     Header always set Referrer-Policy "strict-origin-when-cross-origin"
-    Header always set Content-Security-Policy "default-src 'self'; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self';"
+    Header always set Content-Security-Policy "default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; object-src 'none'; base-uri 'self';"
 
     <FilesMatch "\.(css|js)$">
         Header set Cache-Control "public, max-age=604800"

@@ -8,8 +8,6 @@ const app = {
   navButtons: [],
 
   init: function () {
-    document.body.classList.add("js-enabled");
-
     this.body = document.body;
     this.timeEl = document.getElementById("time");
     this.hexEl = document.getElementById("hex");
