@@ -34,6 +34,8 @@ python3 -m http.server 8000
 
 Inspired by [thecolourclock.co.uk](http://thecolourclock.co.uk/), built without Flash.
 
+Source code on [GitHub](https://github.com/polent/Color).
+
 ## License
 
 This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
